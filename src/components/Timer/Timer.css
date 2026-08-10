@@ -1,0 +1,86 @@
+.timer {
+  background: white;
+  margin: 30px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.timer:hover {
+  transform: translateY(-5px);
+}
+
+
+.timer h2 {
+  color: #222;
+  margin-bottom: 20px;
+}
+
+
+.timer h1 {
+  font-size: 50px;
+  margin: 20px 0;
+  color: #2563eb;
+}
+
+
+/* Buttons */
+
+.timer-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.timer-buttons button {
+  padding: 12px 20px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.timer-buttons button:hover {
+  background: #1d4ed8;
+}
+
+
+/* 🌙 Dark Mode */
+
+.app.dark .timer {
+  background: #1e1e1e;
+}
+
+.app.dark .timer h2,
+.app.dark .timer h1 {
+  color: white;
+}
+
+
+/* 📱 Mobile */
+
+@media (max-width:768px){
+
+  .timer {
+    margin: 10px;
+    padding: 15px;
+  }
+
+  .timer h1 {
+    font-size: 40px;
+  }
+
+  .timer-buttons {
+    flex-direction: column;
+  }
+
+  .timer-buttons button {
+    width: 100%;
+  }
+
+}

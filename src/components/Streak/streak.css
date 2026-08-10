@@ -1,0 +1,41 @@
+.streak {
+  background: white;
+  margin: 30px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.streak h2 {
+  color: #ff6600;
+  margin-bottom: 10px;
+}
+
+.streak h1 {
+  font-size: 40px;
+  color: #ff4500;
+  margin-bottom: 10px;
+}
+
+.streak p {
+  color: #555;
+}
+
+/* 🌙 Dark Mode */
+.app.dark .streak {
+  background: #1e1e1e;
+}
+
+.app.dark .streak h2 {
+  color: #ff9800;   /* Orange heading */
+}
+
+.app.dark .streak h1 {
+  color: white;     /* Days white */
+}
+
+.app.dark .streak p {
+  color: #ddd;      /* Light gray text */
+}

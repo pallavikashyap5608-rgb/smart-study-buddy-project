@@ -1,0 +1,232 @@
+.todo {
+  background: white;
+  margin: 30px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.todo:hover {
+  transform: translateY(-5px);
+}
+
+.todo h2 {
+  color: #222;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Input Area */
+
+.todo-input {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-input input,
+.todo-input select {
+  flex: 1;
+  min-width: 150px;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.todo-input button {
+  padding: 12px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.todo-input button:hover {
+  background: #1d4ed8;
+}
+
+/* Task List */
+
+.todo ul {
+  list-style: none;
+  padding: 0;
+}
+
+.todo li {
+  background: #f8fafc;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-info {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.category {
+  background: #dbeafe;
+  color: #1d4ed8;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.priority-high {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.priority-medium {
+  background: #fef3c7;
+  color: #d97706;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.priority-low {
+  background: #dcfce7;
+  color: #16a34a;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.task-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.task-buttons button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+}
+
+.task-buttons button:nth-child(1) {
+  background: #22c55e;
+}
+
+.task-buttons button:nth-child(2) {
+  background: #f59e0b;
+}
+
+.task-buttons button:nth-child(3) {
+  background: #ef4444;
+}
+
+/* Completed Task */
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* 🌙 Dark Mode */
+
+.app.dark .todo {
+  background: #1e1e1e;
+}
+
+.app.dark .todo h2 {
+  color: white;
+}
+
+.app.dark .todo input,
+.app.dark .todo select {
+  background: #2d2d2d;
+  color: white;
+  border: 1px solid #555;
+}
+
+.app.dark .todo input::placeholder {
+  color: #bbb;
+}
+
+.app.dark .todo li {
+  background: #2c2c2c;
+  color: white;
+}
+
+.app.dark .category {
+  background: #1e3a8a;
+  color: #bfdbfe;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .todo {
+    margin: 10px;
+    padding: 15px;
+  }
+
+  .todo-input {
+    flex-direction: column;
+  }
+
+  .todo-input input,
+  .todo-input select,
+  .todo-input button {
+    width: 100%;
+  }
+
+  .task-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .task-buttons {
+    width: 100%;
+  }
+
+  .task-buttons button {
+    flex: 1;
+  }
+}
+.due-date {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #555;
+}
+
+.app.dark .due-date {
+    color: #ddd;
+}
+.overdue {
+    display: block;
+    margin-top: 8px;
+    color: red;
+    font-weight: bold;
+}
+
+.app.dark .overdue {
+    color: #ff6b6b;
+}

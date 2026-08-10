@@ -1,0 +1,29 @@
+.notifications {
+    background: white;
+    margin: 30px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.notifications h2 {
+    color: #222;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.notifications p {
+    color: #444;
+    margin: 10px 0;
+    font-size: 17px;
+}
+
+.app.dark .notifications {
+    background: #1e1e1e;
+}
+
+.app.dark .notifications h2,
+.app.dark .notifications p {
+    color: white;
+}

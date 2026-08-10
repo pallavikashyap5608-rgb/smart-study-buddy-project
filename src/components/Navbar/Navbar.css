@@ -1,0 +1,52 @@
+.navbar {
+    background: #2563eb;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+}
+
+.navbar:hover {
+    transform: translateY(-3px);
+}
+
+
+.navbar h1 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+
+/* 🌙 Dark Mode */
+
+.app.dark .navbar {
+    background: #1e1e1e;
+    color: white;
+    border: 1px solid #333;
+}
+
+.app.dark .navbar h1 {
+    color: white;
+}
+
+
+/* 📱 Mobile Responsive */
+
+@media (max-width:768px){
+
+    .navbar {
+        padding: 15px;
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .navbar h1 {
+        font-size: 24px;
+    }
+
+}

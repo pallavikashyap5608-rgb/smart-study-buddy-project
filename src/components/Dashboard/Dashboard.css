@@ -1,0 +1,53 @@
+.dashboard {
+  background: white;
+  margin: 30px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.dashboard h2{
+  color:#2563eb;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+  margin-top:25px;
+}
+
+.card{
+  background:#2563eb;
+  color:white;
+  border-radius:12px;
+  padding:20px;
+  text-align:center;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.card h3{
+  margin-bottom:10px;
+  font-size:18px;
+}
+
+.card h1{
+  font-size:40px;
+}
+
+.app.dark .dashboard{
+  background:#1e1e1e;
+}
+
+.app.dark .dashboard h2,
+.app.dark .dashboard p{
+  color:white;
+}
+
+.app.dark .card{
+  background:#374151;
+}

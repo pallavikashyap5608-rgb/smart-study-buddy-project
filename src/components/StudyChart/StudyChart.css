@@ -1,0 +1,14 @@
+.study-chart {
+  width: 90%;
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.study-chart canvas {
+  max-height: 400px;
+}
+

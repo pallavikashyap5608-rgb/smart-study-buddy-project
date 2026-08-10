@@ -1,0 +1,111 @@
+.goals {
+  background: white;
+  margin: 30px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.goals:hover {
+  transform: translateY(-5px);
+}
+
+
+.goals h2 {
+  color: #222;
+  margin-bottom: 20px;
+}
+
+
+/* Goal Input */
+
+.goal-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.goal-input input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.goal-input button {
+  padding: 12px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.goal-input button:hover {
+  background: #1d4ed8;
+}
+
+
+/* Goal List */
+
+.goals ul {
+  list-style: none;
+  padding: 0;
+}
+
+.goals li {
+  background: #f4f4f4;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+
+/* 🌙 Dark Mode Fix */
+
+.app.dark .goals {
+  background: #1e1e1e;
+  color: white;
+}
+
+.app.dark .goals h2,
+.app.dark .goals p,
+.app.dark .goals li,
+.app.dark .goals span {
+  color: white;
+}
+
+.app.dark .goals li {
+  background: #2c2c2c;
+}
+
+.app.dark .goal-input input {
+  background: #2d2d2d;
+  color: white;
+  border: 1px solid #555;
+}
+
+.app.dark .goal-input input::placeholder {
+  color: #bbb;
+}
+
+
+/* 📱 Mobile */
+
+@media (max-width:768px){
+
+  .goals {
+    margin: 10px;
+    padding: 15px;
+  }
+
+  .goal-input {
+    flex-direction: column;
+  }
+
+  .goal-input button {
+    width: 100%;
+  }
+
+}

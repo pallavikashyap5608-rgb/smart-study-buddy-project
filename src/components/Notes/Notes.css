@@ -1,0 +1,111 @@
+.notes {
+  background: white;
+  margin: 30px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.notes:hover {
+  transform: translateY(-5px);
+}
+
+
+.notes h2 {
+  color: #222;
+  margin-bottom: 20px;
+}
+
+
+/* Input Section */
+
+.notes-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.notes-input input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+
+/* Button */
+
+.notes-input button {
+  padding: 12px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.notes-input button:hover {
+  background: #1d4ed8;
+}
+
+
+/* Notes List */
+
+.notes ul {
+  list-style: none;
+  padding: 0;
+}
+
+.notes li {
+  background: #f4f4f4;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+
+/* 🌙 Dark Mode */
+
+.app.dark .notes {
+  background: #1e1e1e;
+}
+
+.app.dark .notes h2 {
+  color: white;
+}
+
+.app.dark .notes input {
+  background: #2d2d2d;
+  color: white;
+  border: 1px solid #555;
+}
+
+.app.dark .notes input::placeholder {
+  color: #bbb;
+}
+
+.app.dark .notes li {
+  background: #2c2c2c;
+  color: white;
+}
+
+
+/* 📱 Mobile */
+
+@media (max-width:768px){
+
+  .notes {
+    margin: 10px;
+    padding: 15px;
+  }
+
+  .notes-input {
+    flex-direction: column;
+  }
+
+  .notes-input button {
+    width: 100%;
+  }
+
+}
